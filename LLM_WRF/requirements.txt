@@ -1,0 +1,15 @@
+# 核心依赖
+python-a2a
+langchain
+langchain-openai
+fastapi
+uvicorn
+
+# 数据处理和可视化
+matplotlib
+pandas
+numpy
+
+# 其他依赖
+python-dotenv
+requests
