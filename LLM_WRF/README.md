@@ -159,12 +159,17 @@ LLM_WRF/
 
 ### 空间分布图
 - `contourf`：色斑图
+- <img width="1158" height="1634" alt="(a)_CR_CTL" src="https://github.com/user-attachments/assets/b1f56f32-ea16-4e69-a78e-15025c3c9146" />
+
 
 ### 折线图
 - `line_hours`：时间序列折线图
 - `line_hours_diff`：时间序列差值折线图
 - `plot_point_hourly_line`：经纬度点时间序列折线图
 - `plot_point_hourly_line_diff`：经纬度点时间序列差值折线图
+- <img width="747" height="679" alt="image" src="https://github.com/user-attachments/assets/aed4a338-403d-4ebb-a00a-8a33aed00811" />
+
+
 
 ### 柱状图
 - **竖向柱状图（x轴是LCZ类型）**：
@@ -174,9 +179,14 @@ LLM_WRF/
 - **竖向柱状图（x轴是情景）**：
   - `draw_scenario_daynight_bars`：情景的日夜对比柱状图
   - `draw_scenario_difference_bars`：情景差值柱状图
+  - <img width="465" height="386" alt="image" src="https://github.com/user-attachments/assets/13f139c3-0879-47e4-b62a-79001bdaf20b" />
+
+  - 
 - **横向柱状图**：
   - `plot_ctl_bar_chart`：CTL情景的日夜差值横向柱状图
   - `plot_scenario_difference_bar_chart`：两个情景之间的日夜差值横向柱状图
+  - <img width="551" height="352" alt="image" src="https://github.com/user-attachments/assets/898fb804-7545-4b2a-b41d-71187058c704" />
+
 
 ## 技术栈
 
@@ -201,6 +211,5 @@ LLM_WRF/
 
 ## 联系方式
 
-- 项目维护者：[Your Name]
-- 邮箱：[your.email@example.com]
-- GitHub：[https://github.com/your-username](https://github.com/your-username)
+- 项目维护者：SJ Peng
+- 邮箱：7023aw@gmail.com
